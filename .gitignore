@@ -26,3 +26,6 @@ Just Add Power.indigoPlugin/Contents/Packages*
 
 # Test artifacts
 .pytest_cache/
+
+# Local symlink to mike-local-development-scripts (never publish)
+/package_indigo_plugin_for_release.sh
